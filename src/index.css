@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos Globais */
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #080808;
+    color: #f4f4f5; 
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+  }
+}
+
+/* Customização da barra de rolagem */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e50914;
+}
